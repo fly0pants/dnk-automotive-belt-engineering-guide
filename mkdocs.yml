@@ -1,0 +1,9 @@
+site_name: Automotive Belt Cross-Reference & Timing Kit Spec Manual
+site_description: Aftermarket engineering reference for automotive timing belts, multi-rib serpentine belts, timing component kits, tensioners, and distributor sample approval from DNK Autoparts.
+site_url: https://dnk-automotive-belt-engineering-guide.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Overview & Cross-Reference Checks: index.md
+  - Timing Kits, Chains & Tensioners: timing-kits-tensioners.md
+  - Sample Approval & Private-Label RFQ: sample-private-label.md
